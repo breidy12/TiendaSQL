@@ -46,4 +46,4 @@ El proyecto contiene **30 reportes**, algunos ejemplos son:
 ## ⚙️ Cómo usar este proyecto
 1. Clona este repositorio:
    ```bash
-   git clone https://github.com/TU-USUARIO/TiendaSQL.git
+   git clone https://github.com/breidy12/TiendaSQL.git
